@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" font-family="-apple-system, 'Hiragino Sans', 'Yu Gothic', sans-serif">
+  <!-- 表面 -->
+  <text x="20" y="34" font-size="28" font-weight="bold" fill="#1a237e">表面</text>
+  <rect x="20" y="48" width="560" height="300" rx="20" fill="#1e40af"/>
+  <rect x="60" y="90" width="80" height="60" rx="8" fill="#eab308"/>
+  <path d="M60 120H140M87 90V150M113 90V150" stroke="#854d0e" stroke-width="2"/>
+  <text x="156" y="129" font-size="26" fill="#fff">ICチップ</text>
+  <rect x="46" y="178" width="508" height="58" rx="8" fill="none" stroke="#fde047" stroke-width="4"/>
+  <text x="300" y="219" font-size="36" font-weight="bold" fill="#fff" text-anchor="middle" textLength="420">0000 0000 0000 0000</text>
+  <text x="46" y="270" font-size="26" font-weight="bold" fill="#fde047">① カード番号</text>
+  <rect x="400" y="256" width="154" height="46" rx="8" fill="none" stroke="#fde047" stroke-width="4"/>
+  <text x="477" y="290" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">12/30</text>
+  <text x="554" y="334" font-size="26" font-weight="bold" fill="#fde047" text-anchor="end">② 有効期限</text>
+  <!-- 裏面 -->
+  <text x="20" y="404" font-size="28" font-weight="bold" fill="#1a237e">裏面</text>
+  <rect x="20" y="418" width="560" height="300" rx="20" fill="#475569"/>
+  <rect x="20" y="454" width="560" height="64" fill="#0f172a"/>
+  <text x="300" y="496" font-size="26" fill="#fff" text-anchor="middle">磁気ストライプ</text>
+  <rect x="46" y="556" width="350" height="54" fill="#f1f5f9"/>
+  <rect x="420" y="554" width="130" height="58" rx="8" fill="#fff" stroke="#fde047" stroke-width="5"/>
+  <text x="485" y="595" font-size="34" font-weight="bold" fill="#b91c1c" text-anchor="middle">000</text>
+  <text x="554" y="660" font-size="26" font-weight="bold" fill="#fde047" text-anchor="end">③ セキュリティコード（3桁）</text>
+</svg>

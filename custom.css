@@ -176,3 +176,18 @@
   font-size: 21px !important;
   font-weight: bold !important;
 }
+
+/* 図をスライドの幅いっぱいに拡大する（::: {.wide-diagram} で囲んだ図だけに適用） */
+.reveal .wide-diagram svg {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  max-height: 330px !important;
+  display: block;
+  margin: 0 auto;
+}
+
+/* 表を本文と同じ大きさにする（::: {.big-table} で囲んだ表だけに適用） */
+.reveal .big-table table {
+  font-size: 0.88em !important;
+}
